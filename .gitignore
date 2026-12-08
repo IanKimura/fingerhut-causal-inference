@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets
+data/
+
+# Course materials
+references/
+
+# Credentials
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Local database files
+*.duckdb
+*.duckdb.wal
