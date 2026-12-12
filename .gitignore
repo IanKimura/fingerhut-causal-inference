@@ -26,3 +26,26 @@ references/
 # Local database files
 *.duckdb
 *.duckdb.wal
+# Local research documentation
+*.md
+!/README.md
+notes/
+.codex/
+.agents/
+
+# Local credentials and caches
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Intermediate reports and scratch output
+outputs/runs/
+outputs/tables/
+tmp/
+*.unverified.parquet
