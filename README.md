@@ -1,6 +1,6 @@
 # Fingerhut marketing and shopping reactivation
 
-UCLA STATS 420, Fall 2026. This project studies 14-day shopping reactivation among previously engaged, inactive customers. The exploratory analysis began with the February 14, 2022 catalog mailing. It found that nearly all eligible catalog recipients also had a February 11 promotion, which motivated the final comparison of both recorded exposures versus neither. The primary estimate is the effect on the treated (ETT) risk difference using normalized inverse propensity weighting. Joint assignment and customer receipt are unverified.
+This project studies 14-day shopping reactivation among previously engaged, inactive customers. The exploratory analysis began with the February 14, 2022 catalog mailing. It found that nearly all eligible catalog recipients also had a February 11 promotion, which motivated the final comparison of both recorded exposures versus neither. The primary estimate is the effect on the treated (ETT) risk difference using normalized inverse propensity weighting. Joint assignment and customer receipt are unverified.
 
 ## Setup and data
 
